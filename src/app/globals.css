@@ -1,0 +1,407 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Batcomputer Tactical Palette (deepened blacks) ───────── */
+  --color-canvas: #000000;
+  --color-surface: #0a0a0c;
+  --color-raise: #101013;
+  --color-gunmetal: #2e2e34;
+  --color-gunmetal-bright: #52525b;
+  --color-primary: #f4f4f6;
+  --color-secondary: #9d9da6;
+  --color-muted: #6b6b74;
+  --color-accent: #cbd5e1;
+  --color-accent-dim: rgba(203, 213, 225, 0.12);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SFMono-Regular", Menlo,
+    monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(203, 213, 225, 0.35);
+  color: #f4f4f6;
+}
+
+/* ── Scrollbar: thin gunmetal ──────────────────────────────── */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border: 2px solid #09090b;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #454549;
+}
+
+/* ── Hero: faint static 1px architectural grid ─────────────── */
+.grid-architectural {
+  background-image: linear-gradient(
+      to right,
+      rgba(39, 39, 42, 0.4) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(39, 39, 42, 0.4) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(
+    ellipse 90% 80% at 50% 0%,
+    black 30%,
+    transparent 75%
+  );
+  mask-image: radial-gradient(
+    ellipse 90% 80% at 50% 0%,
+    black 30%,
+    transparent 75%
+  );
+}
+
+/* ── Dark Knight grunge wall: film-grain noise + vignette ──── */
+.grunge-texture {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+  opacity: 0.05;
+}
+
+.scene-vignette {
+  background: radial-gradient(
+    ellipse 70% 60% at 50% 45%,
+    transparent 55%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+}
+
+/* ── Amber pulse for status indicators ─────────────────────── */
+@keyframes status-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.animate-status-pulse {
+  animation: status-pulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ── Shine: continuous diagonal light sweep across squares ─── */
+.shine {
+  position: relative;
+  overflow: hidden;
+}
+.shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 28%,
+    rgba(244, 244, 246, 0.18) 44%,
+    rgba(244, 244, 246, 0.32) 50%,
+    rgba(244, 244, 246, 0.18) 56%,
+    transparent 72%
+  );
+  transform: translateX(-130%);
+  pointer-events: none;
+  animation: shine-sweep 4.5s ease-in-out infinite;
+  animation-delay: var(--shine-delay, 0s);
+}
+.shine:hover::after {
+  animation-duration: 1.4s;
+}
+@keyframes shine-sweep {
+  0% {
+    transform: translateX(-130%);
+  }
+  55% {
+    transform: translateX(130%);
+  }
+  100% {
+    transform: translateX(130%);
+  }
+}
+
+/* ── Strong soft glow for status badges + panel edge light ── */
+.badge-glow {
+  box-shadow:
+    inset 0 1px 0 rgba(244, 244, 246, 0.12),
+    0 0 14px rgba(203, 213, 225, 0.45),
+    0 0 34px rgba(203, 213, 225, 0.18);
+}
+.panel-edge {
+  box-shadow: inset 0 1px 0 rgba(244, 244, 246, 0.08);
+}
+
+/* ── Batman landing: 3D logo stage & bat-signal ───────────── */
+.bat-scene {
+  perspective: 1200px;
+  perspective-origin: 50% 42%;
+}
+
+.bat-tilt {
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.3s ease-out;
+  will-change: transform;
+  cursor: grab;
+}
+
+/* While the emblem is grabbed, rotation follows the pointer directly */
+.bat-tilt.dragging {
+  transition: none;
+  cursor: grabbing;
+}
+
+.bat-float {
+  transform-style: preserve-3d;
+  animation: bat-float 6s ease-in-out infinite;
+}
+
+.bat-sway {
+  transform-style: preserve-3d;
+  animation: bat-sway 9s ease-in-out infinite;
+}
+
+@keyframes bat-sway {
+  0%,
+  100% {
+    transform: rotateY(-24deg) rotateX(5deg);
+  }
+  50% {
+    transform: rotateY(24deg) rotateX(-5deg);
+  }
+}
+
+@keyframes bat-float {
+  0%,
+  100% {
+    transform: translateY(-10px);
+  }
+  50% {
+    transform: translateY(12px);
+  }
+}
+
+.bat-reflection {
+  transform: scaleY(-1) translateY(14px);
+  opacity: 0.14;
+  filter: blur(3px);
+  -webkit-mask-image: linear-gradient(to bottom, black, transparent 70%);
+  mask-image: linear-gradient(to bottom, black, transparent 70%);
+  animation: reflection-shimmer 6s ease-in-out infinite;
+}
+
+@keyframes reflection-shimmer {
+  0%,
+  100% {
+    opacity: 0.16;
+  }
+  50% {
+    opacity: 0.08;
+  }
+}
+
+/* Sky spotlight: pale cone falling from above onto the emblem */
+.sky-beam {
+  transform-origin: 50% 0%;
+  animation: beam-sway 11s ease-in-out infinite;
+  background: linear-gradient(
+    to bottom,
+    rgba(226, 232, 240, 0.16),
+    rgba(226, 232, 240, 0.05) 55%,
+    transparent 80%
+  );
+  clip-path: polygon(40% 0, 60% 0, 78% 100%, 22% 100%);
+  filter: blur(12px);
+}
+
+@keyframes beam-sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+    opacity: 0.8;
+  }
+  50% {
+    transform: rotate(4deg);
+    opacity: 1;
+  }
+}
+
+/* Breathing halo glow behind the emblem, drifts with mouse parallax */
+.bat-halo {
+  transform: translate(
+    calc(var(--px, 0) * 34px),
+    calc(var(--py, 0) * 24px)
+  );
+  background: radial-gradient(
+    ellipse 55% 45% at 50% 45%,
+    rgba(226, 232, 240, 0.16),
+    rgba(226, 232, 240, 0.05) 45%,
+    transparent 70%
+  );
+  animation: halo-pulse 7s ease-in-out infinite;
+}
+
+@keyframes halo-pulse {
+  0%,
+  100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Light glint sweeping across the brushed-metal emblem face */
+.sheen-sweep {
+  animation: sheen-move 7s ease-in-out infinite;
+}
+
+@keyframes sheen-move {
+  0%,
+  55%,
+  100% {
+    transform: translateX(-640px);
+  }
+  80% {
+    transform: translateX(640px);
+  }
+}
+
+/* Drifting dust motes rising through the beam */
+.bat-mote {
+  bottom: -4%;
+  animation-name: mote-rise;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  box-shadow: 0 0 6px rgba(203, 213, 225, 0.6);
+}
+
+@keyframes mote-rise {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate3d(var(--mote-drift, 0px), -108vh, 0);
+    opacity: 0;
+  }
+}
+
+/* Title glow flicker, like a sign catching power */
+.bat-title {
+  animation: title-flicker 4.5s ease-in-out infinite;
+}
+
+@keyframes title-flicker {
+  0%,
+  100% {
+    text-shadow:
+      0 0 16px rgba(203, 213, 225, 0.35),
+      0 0 52px rgba(203, 213, 225, 0.15);
+  }
+  50% {
+    text-shadow:
+      0 0 8px rgba(203, 213, 225, 0.2),
+      0 0 30px rgba(203, 213, 225, 0.08);
+  }
+}
+
+/* Boot readout types itself in once on load */
+.bat-boot {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 1px solid var(--color-muted);
+  width: 0;
+  animation: boot-type 2.4s steps(44, end) 0.4s forwards,
+    caret-blink 0.9s step-end 2.8s infinite;
+}
+
+@keyframes boot-type {
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes caret-blink {
+  0%,
+  100% {
+    border-right-color: transparent;
+  }
+  50% {
+    border-right-color: var(--color-muted);
+  }
+}
+
+/* Scroll cue bob */
+.bat-chevron {
+  animation: chevron-bob 2s ease-in-out infinite;
+}
+
+@keyframes chevron-bob {
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, 8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-status-pulse {
+    animation: none;
+  }
+  .shine::after {
+    animation: none;
+  }
+  .bat-sway,
+  .bat-float,
+  .sky-beam,
+  .bat-halo,
+  .sheen-sweep,
+  .bat-mote,
+  .bat-title,
+  .bat-chevron,
+  .bat-reflection {
+    animation: none;
+  }
+  .bat-halo {
+    transform: none;
+  }
+  .bat-boot {
+    width: 100%;
+    animation: none;
+    border-right: none;
+  }
+  .bat-tilt {
+    transition: none;
+    transform: none;
+  }
+}

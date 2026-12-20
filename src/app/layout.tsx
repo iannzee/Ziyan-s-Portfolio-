@@ -15,9 +15,12 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ziyanportfolio.vercel.app"),
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   title: "Ziyan Patel — Applied AI / Machine Learning Engineer",
   description:
-    "Final-year CSE student building AI applications in Python — LLM apps with RAG, tool-calling agents, and NLP pipelines — plus classical ML projects in forecasting and classification.",
+    "Final-year CSE student in Hyderabad, India, open to ML/AI internships. Flagship KnightLearn AI is live and free; plus RAG, forecasting, and NLP projects with public repos.",
   keywords: [
     "Ziyan Patel",
     "Applied AI Engineer",
@@ -34,6 +37,16 @@ export const metadata: Metadata = {
     description:
       "RAG assistants, tool-routing agents, demand forecasting, and resume screening — all built in Python.",
     type: "website",
+    url: "https://ziyanportfolio.vercel.app/",
+    siteName: "Ziyan Patel — Portfolio",
+    locale: "en_IN",
+    images: [{ url: "/og.svg", width: 1200, height: 630, alt: "Ziyan Patel — Applied AI / ML Engineer, Hyderabad" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ziyan Patel — Applied AI / Machine Learning Engineer",
+    description: "Hyderabad, India. Open to ML/AI internships. Flagship: KnightLearn AI, live and free.",
+    images: ["/og.svg"],
   },
 };
 

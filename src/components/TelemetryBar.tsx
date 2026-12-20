@@ -19,15 +19,15 @@ export default function TelemetryBar() {
             <span className="text-secondary">SYS.ID: ZIYAN_PATEL</span>
             <span className="mx-1.5 text-gunmetal-bright">//</span>
             <span className="hidden sm:inline">
-              LOC: HYD_IN
+              HYDERABAD, INDIA
               <span className="mx-1.5 text-gunmetal-bright">//</span>
             </span>
             CGPA: 8.5
             <span className="mx-1.5 text-gunmetal-bright">//</span>
             <span className="hidden md:inline text-secondary">
-              STATUS: OPEN_TO_ML_ROLES
+              OPEN TO ML/AI INTERNSHIPS
             </span>
-            <span className="md:hidden text-secondary">OPEN_TO_ML_ROLES</span>
+            <span className="md:hidden text-secondary">OPEN TO ML/AI INTERNSHIPS</span>
           </span>
         </div>
 

@@ -1,6 +1,9 @@
 import { CONTACT } from "@/lib/data";
 
 const LINKS = [
+  ...(CONTACT.linkedin
+    ? [{ label: "LinkedIn", href: CONTACT.linkedin, external: true }]
+    : []),
   { label: CONTACT.email, href: `mailto:${CONTACT.email}` },
   { label: CONTACT.phone, href: `tel:${CONTACT.phone.replace(/\s/g, "")}` },
   { label: "GitHub / iannzee", href: CONTACT.github, external: true },
@@ -35,8 +38,8 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-gunmetal pt-6 font-mono text-[11px] text-muted sm:flex-row sm:justify-between">
           <span>
-            <span className="text-secondary">SESSION:</span> OPEN_TO_ML_ROLES{" "}
-            <span className="mx-1 text-gunmetal-bright">//</span> LOC: HYD_IN
+            <span className="text-secondary">SESSION:</span> OPEN_TO_ML_AI_INTERNSHIPS{" "}
+            <span className="mx-1 text-gunmetal-bright">//</span> LOC: HYDERABAD, INDIA
           </span>
           <span>© {new Date().getFullYear()} ZIYAN PATEL</span>
         </div>

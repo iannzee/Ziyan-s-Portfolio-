@@ -52,7 +52,7 @@ function BatLogo() {
     <div
       className="bat-sway relative"
       style={{
-        width: "min(72vw, 440px)",
+        width: "min(52vw, 260px)",
         aspectRatio: "600 / 340",
         transformStyle: "preserve-3d",
       }}
@@ -143,7 +143,7 @@ function BatReflection() {
   return (
     <div
       className="bat-reflection pointer-events-none absolute left-1/2 top-full -translate-x-1/2"
-      style={{ width: "min(72vw, 440px)", aspectRatio: "600 / 340" }}
+      style={{ width: "min(52vw, 260px)", aspectRatio: "600 / 340" }}
       aria-hidden="true"
     >
       <svg viewBox="0 0 600 340" className="h-full w-full">
@@ -257,7 +257,7 @@ export default function BatLanding() {
   };
 
   return (
-    <section className="bat-scene relative flex min-h-screen flex-col items-center justify-center overflow-hidden border-b border-gunmetal">
+    <section className="bat-scene relative flex flex-col items-center justify-center overflow-hidden border-b border-gunmetal py-10 sm:py-14">
       {/* Sky spotlight falling from above */}
       <div className="sky-beam pointer-events-none absolute inset-x-0 top-0 h-[85%]" aria-hidden="true" />
 
@@ -294,7 +294,7 @@ export default function BatLanding() {
 
       {/* Boot readout, top of the screen */}
       <p className="bat-boot absolute left-4 top-5 font-mono text-[10px] tracking-[0.25em] text-muted sm:left-6 sm:top-6 sm:text-[11px]">
-        GOTHAM NODE 0x2F // BATCOMPUTER ONLINE // ACCESS GRANTED
+        HYDERABAD, INDIA // OPEN TO ML/AI INTERNSHIPS
       </p>
 
       {/* 3D stage */}
@@ -304,34 +304,24 @@ export default function BatLanding() {
           <BatReflection />
         </div>
 
-        <h1 className="bat-title mt-10 text-center font-mono text-3xl font-semibold tracking-[0.3em] text-primary sm:text-5xl">
+        <h1 className="bat-title mt-6 text-center font-mono text-3xl font-semibold tracking-[0.3em] text-primary sm:text-5xl">
           ZIYAN PATEL
         </h1>
         <p className="bat-title mt-4 text-center font-mono text-[11px] tracking-[0.35em] text-accent sm:text-sm">
-          {CONTACT.role.toUpperCase()} — GOTHAM DIVISION
+          {CONTACT.role.toUpperCase()} · {CONTACT.location.toUpperCase()}
         </p>
 
         <button
           onClick={scrollToConsole}
           className="shine mt-10 inline-flex items-center gap-3 rounded-md border border-accent/60 bg-accent-dim px-6 py-3 font-mono text-xs tracking-[0.2em] text-primary transition-colors hover:border-accent hover:bg-accent/20"
         >
-          &gt;_ ENTER THE CONSOLE
+          &gt;_ VIEW PROJECTS &amp; PROOF
         </button>
       </div>
 
       {/* Storm layer: rain, lightning, smoke, click shockwaves */}
       <StormFX />
 
-      {/* Scroll cue */}
-      <button
-        onClick={scrollToConsole}
-        aria-label="Scroll to content"
-        className="bat-chevron absolute bottom-6 left-1/2 -translate-x-1/2 p-2 text-muted transition-colors hover:text-accent"
-      >
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-          <path d="M4 9l8 8 8-8" />
-        </svg>
-      </button>
     </section>
   );
 }

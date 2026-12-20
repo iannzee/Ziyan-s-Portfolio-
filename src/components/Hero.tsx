@@ -28,7 +28,7 @@ export default function Hero() {
 
       <div className="relative mx-auto max-w-6xl px-4 pb-14 pt-16 sm:px-6 sm:pb-20 sm:pt-24">
         <p className="mb-4 font-mono text-[11px] tracking-[0.2em] text-muted">
-          INIT · APPLIED AI / ML SYSTEMS CONSOLE
+          HYDERABAD, INDIA · OPEN TO ML/AI INTERNSHIPS
         </p>
 
         <h1 className="text-4xl font-semibold tracking-tight text-primary sm:text-6xl">
@@ -36,6 +36,11 @@ export default function Hero() {
         </h1>
         <p className="mt-3 font-mono text-sm tracking-wide text-secondary sm:text-base">
           {CONTACT.role}
+        </p>
+
+        <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-200">
+          <span className="h-2 w-2 rounded-full bg-emerald-300" aria-hidden="true" />
+          {CONTACT.availability}
         </p>
 
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-secondary">
@@ -62,6 +67,24 @@ export default function Hero() {
           >
             GitHub
           </a>
+          <a
+            href="https://ml-ai-visualized.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shine inline-flex items-center gap-2 rounded-md border border-sky-300/50 bg-sky-300/10 px-4 py-2.5 text-sm font-medium text-primary transition-colors hover:border-sky-200"
+          >
+            ▶ Live: KnightLearn AI
+          </a>
+          {CONTACT.linkedin ? (
+            <a
+              href={CONTACT.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shine inline-flex items-center gap-2 rounded-md border border-gunmetal bg-surface px-4 py-2.5 text-sm text-secondary transition-colors hover:border-gunmetal-bright hover:text-primary"
+            >
+              LinkedIn
+            </a>
+          ) : null}
           <button
             onClick={copyEmail}
             aria-live="polite"

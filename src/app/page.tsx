@@ -6,7 +6,7 @@ import ModelCard from "@/components/ModelCard";
 import Skills from "@/components/Skills";
 import TelemetryBar from "@/components/TelemetryBar";
 import Timeline from "@/components/Timeline";
-import { PROJECTS } from "@/lib/data";
+import { ABOUT, PROJECTS } from "@/lib/data";
 
 function SectionHeader({
   index,
@@ -46,13 +46,21 @@ export default function Home() {
             <SectionHeader
               index="01 // SELECTED PROJECTS"
               title="Model Cards"
-              subtitle="FOUR REGISTERED SYSTEMS · CLICK ARCHITECTURE TO EXPAND"
+              subtitle="LIVE DEMO + PUBLIC REPOS · CLICK ARCHITECTURE TO EXPAND"
             />
             <div className="grid gap-6 lg:grid-cols-2">
               {PROJECTS.map((project, i) => (
                 <ModelCard key={project.id} project={project} index={i} />
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* ── About / what I am looking for ─────────────────── */}
+        <section id="about" className="border-b border-gunmetal">
+          <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+            <SectionHeader index="00 // ABOUT" title="What I Am Looking For" subtitle="HYDERABAD OR REMOTE" />
+            <p className="max-w-3xl text-base leading-relaxed text-secondary">{ABOUT}</p>
           </div>
         </section>
 

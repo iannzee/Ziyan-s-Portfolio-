@@ -46,20 +46,22 @@ export const PROJECTS: Project[] = [
   {
     id: "knightlearn",
     index: "M.01",
-    title: "KnightLearn AI — ML/AI Visualized (Flagship)",
+    title: "KnightLearn AI — Founder & Developer (Flagship)",
     status: "LIVE",
     statusLabel: "LIVE · FREE",
     problem:
-      "A free visual-learning app that teaches ML/AI from zero to interview-ready, built for my own preparation and for friends who are starting from zero like me.",
+      "Founder and developer of a free visual-learning app that teaches ML/AI from zero to interview-ready, built for my own preparation and for friends starting from zero like me. Founder credit is shown on the landing and login pages and links back to this portfolio.",
     architecture: [
       "144 lessons in 12 phases in a fixed sequence: Foundations, Python, Maths for ML, SQL, Data Science, DSA, ML, Deep Learning, NLP, GenAI, LLM Evaluation, Interview — each lesson has a quiz, an exercise, and resources.",
-      "Accounts with saved progress (Google/GitHub/email/guest), XP, streaks, daily quests, friends leaderboard, certificates, revision flashcards, an in-browser Python/SQL code runner, and an Ask Nexus AI tutor.",
+      "Accounts with saved progress (Google/GitHub/email/guest), XP, streaks, daily quests, friends leaderboard, certificates, revision flashcards, an in-browser Python/SQL code runner, an Ask Nexus AI tutor, and a guided Nexus-character tutorial for new users.",
+      "Owner-only Personal Space (server-verified) with interview-preparation material, a private GitHub Streak tab, and an Active Users view; private content is never in the public bundle.",
     ],
     pipeline: ["PYTHON", "MATHS", "SQL", "DATA SCI", "DSA", "ML", "DL", "NLP", "GENAI", "EVAL", "INTERVIEW"],
     stack: ["JavaScript", "Supabase", "Vercel", "Gemini API", "PWA"],
     proof: [
       "Live and free to try — no card, guest entry works",
       "144 lessons · 12 phases · 98 curated resources (count them in the app)",
+      "Guided tutorial, founder credit on landing/login, and owner-only Personal Space with Active Users",
       "Pre-launch audit done: private material blocked publicly, AI chat rate-limited, password reset, deep-links",
     ],
     learned:
@@ -249,7 +251,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: "tools",
     label: "TOOLS & FOUNDATIONS",
-    skills: ["Git", "GitHub", "OOP", "Data Structures & Algorithms"],
+    skills: ["Git", "GitHub", "JavaScript", "Supabase", "Vercel", "OOP", "Data Structures & Algorithms"],
   },
 ];
 
@@ -262,12 +264,12 @@ export const EDUCATION = {
 
 export const TELEMETRY_STRIP = [
   { value: "KnightLearn AI — live, free", label: "Flagship product" },
-  { value: "132 lessons · 11 phases", label: "Built & audited" },
+  { value: "144 lessons · 12 phases · 98 resources", label: "Built & audited" },
   { value: "B.E. CSE '27 · CGPA 8.5", label: "Osmania University" },
 ] as const;
 
 export const SUMMARY =
-  "Final-year CSE student at Osmania University, Hyderabad (CGPA 8.5, graduating July 2027). I build applied AI in Python — a live ML/AI learning platform, RAG assistants with citations, tool-routing agents, and classical ML in forecasting and NLP. Open to ML/AI internships in Hyderabad or remote.";
+  "Final-year CSE student at Osmania University, Hyderabad (CGPA 8.5, graduating July 2027). I build applied AI in Python — a live ML/AI learning platform (144 lessons, 12 phases, 98 resources), RAG assistants with citations, tool-routing agents, and classical ML in forecasting and NLP. Open to ML/AI internships in Hyderabad or remote.";
 
 export const ABOUT =
-  "I am looking for an ML/AI Engineer internship where I can ship real systems and learn from a strong team. My strongest proof is live: KnightLearn AI, a free learning platform I built, audited, and keep improving. My other projects are public on GitHub, and I would rather show honest method and limits than impressive numbers I cannot defend.";
+  "I am looking for an ML/AI Engineer internship where I can ship real systems and learn from a strong team. My strongest proof is live: KnightLearn AI, a free learning platform I founded, built, audited, and keep improving — 144 lessons, 12 phases, 98 resources, with a guided tutorial and an owner-only Personal Space. My other projects are public on GitHub, and I would rather show honest method and limits than impressive numbers I cannot defend.";

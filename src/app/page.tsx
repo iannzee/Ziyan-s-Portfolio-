@@ -1,11 +1,8 @@
-import BatLanding from "@/components/BatLanding";
-import CommandPalette from "@/components/CommandPalette";
 import Footer from "@/components/Footer";
 import GitHubStreak from "@/components/GitHubStreak";
 import Hero from "@/components/Hero";
 import ModelCard from "@/components/ModelCard";
 import Skills from "@/components/Skills";
-import TelemetryBar from "@/components/TelemetryBar";
 import Timeline from "@/components/Timeline";
 import { ABOUT, PROJECTS } from "@/lib/data";
 
@@ -22,7 +19,7 @@ function SectionHeader({
     <div className="mb-8 flex items-end justify-between gap-4 border-b border-gunmetal pb-3">
       <div>
         <p className="font-mono text-[11px] tracking-[0.2em] text-muted">{index}</p>
-        <h2 className="mt-1 text-2xl font-semibold tracking-tight text-primary sm:text-3xl">
+        <h2 className="font-display mt-1 text-3xl font-light tracking-tight text-primary sm:text-4xl">
           {title}
         </h2>
       </div>
@@ -36,17 +33,15 @@ function SectionHeader({
 export default function Home() {
   return (
     <>
-      <TelemetryBar />
       <main>
-        <BatLanding />
         <Hero />
 
         {/* ── Selected Projects ─────────────────────────────── */}
         <section id="projects" className="border-b border-gunmetal">
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
             <SectionHeader
-              index="01 // SELECTED PROJECTS"
-              title="Model Cards"
+              index="01 — SELECTED PROJECTS"
+              title="Selected Projects"
               subtitle="LIVE DEMO + PUBLIC REPOS · CLICK ARCHITECTURE TO EXPAND"
             />
             <div className="grid gap-6 lg:grid-cols-2">
@@ -60,7 +55,7 @@ export default function Home() {
         {/* ── About / what I am looking for ─────────────────── */}
         <section id="about" className="border-b border-gunmetal">
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-            <SectionHeader index="00 // ABOUT" title="What I Am Looking For" subtitle="HYDERABAD OR REMOTE" />
+            <SectionHeader index="02 — ABOUT" title="About" subtitle="HYDERABAD OR REMOTE" />
             <p className="max-w-3xl text-base leading-relaxed text-secondary">{ABOUT}</p>
           </div>
         </section>
@@ -68,7 +63,7 @@ export default function Home() {
         {/* ── GitHub Streak ─────────────────────────────────── */}
         <section id="github" className="border-b border-gunmetal">
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-            <SectionHeader index="01B // GITHUB ACTIVITY" title="GitHub Streak" subtitle="PUBLIC CONTRIBUTIONS · UPDATED HOURLY" />
+            <SectionHeader index="03 — GITHUB ACTIVITY" title="GitHub Streak" subtitle="PUBLIC CONTRIBUTIONS · UPDATED HOURLY" />
             <GitHubStreak />
           </div>
         </section>
@@ -77,8 +72,8 @@ export default function Home() {
         <section id="skills" className="border-b border-gunmetal">
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
             <SectionHeader
-              index="02 // TECHNICAL SKILLS"
-              title="Capability Matrix"
+              index="04 — TECHNICAL SKILLS"
+              title="Skills"
               subtitle="GROUPED INVENTORY — NO DECORATIVE METRICS"
             />
             <Skills />
@@ -89,8 +84,8 @@ export default function Home() {
         <section id="experience" className="border-b border-gunmetal">
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
             <SectionHeader
-              index="03 // EXPERIENCE & TRAINING"
-              title="Training Log"
+              index="05 — EXPERIENCE & TRAINING"
+              title="Experience"
               subtitle="CHRONOLOGICAL RECORD"
             />
             <Timeline />
@@ -98,7 +93,6 @@ export default function Home() {
         </section>
       </main>
       <Footer />
-      <CommandPalette />
     </>
   );
 }

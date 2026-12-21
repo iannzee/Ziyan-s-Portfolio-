@@ -127,3 +127,16 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .intro-bubble { margin-inline: 4px; }
 }
 @media (prefers-reduced-motion: reduce) { .zc-sparkles { animation: none !important; } }
+
+/* Nexus avatar guide character */
+.nexus-guide { position: relative; display: grid; place-items: center; }
+.nexus-guide-img { width: 100%; height: 100%; object-fit: contain; user-select: none; animation: nexus-float 4.4s cubic-bezier(.37,0,.23,1) infinite; filter: drop-shadow(0 18px 24px rgba(28,26,23,.22)); }
+.nexus-wave-tilt { animation: nexus-wave-tilt 2.2s cubic-bezier(.37,0,.23,1) infinite; transform-origin: 50% 85%; }
+@keyframes nexus-float { 0%,100% { transform: translateY(0) rotate(-0.7deg); } 50% { transform: translateY(-10px) rotate(0.9deg); } }
+@keyframes nexus-wave-tilt { 0%,100% { transform: translateY(0) rotate(-2.2deg); } 50% { transform: translateY(-8px) rotate(2.4deg); } }
+.nexus-guide-shadow { position: absolute; bottom: 2%; left: 22%; right: 22%; height: 12px; border-radius: 999px; background: rgba(28,26,23,.18); filter: blur(7px); animation: nexus-shadow 4.4s ease-in-out infinite; z-index: -1; }
+@keyframes nexus-shadow { 0%,100% { transform: scaleX(1); opacity: .55; } 50% { transform: scaleX(.82); opacity: .35; } }
+.nexus-sparkle { position: absolute; color: #b7372a; animation: zc-twinkle 2.8s ease-in-out infinite; pointer-events: none; }
+.nexus-sparkle-a { top: 6%; left: 2%; font-size: 20px; }
+.nexus-sparkle-b { top: 22%; right: 0; font-size: 15px; animation-delay: 1.2s; }
+@media (prefers-reduced-motion: reduce) { .nexus-guide-img, .nexus-guide-shadow, .nexus-sparkle { animation: none !important; } }

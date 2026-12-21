@@ -2,16 +2,16 @@
 
 @theme {
   /* Theme A: dark elegant warm palette */
-  --color-canvas: #080706;
-  --color-surface: #100e0c;
-  --color-raise: #171410;
-  --color-gunmetal: #2b2620;
-  --color-gunmetal-bright: #57504a;
-  --color-primary: #f5efe4;
-  --color-secondary: #d6cec0;
-  --color-muted: #a39a8b;
-  --color-accent: #e7dfcf;
-  --color-accent-dim: rgba(203, 213, 225, 0.12);
+  --color-canvas: #f4f6fb;
+  --color-surface: #ffffff;
+  --color-raise: #eef1f8;
+  --color-gunmetal: #d9deea;
+  --color-gunmetal-bright: #94a3b8;
+  --color-primary: #0f172a;
+  --color-secondary: #334155;
+  --color-muted: #64748b;
+  --color-accent: #4f46e5;
+  --color-accent-dim: rgba(79,70,229,0.10);
 
   --font-serif: var(--font-serif), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -151,8 +151,8 @@ body {
 }
 
 
-.font-display{font-family:var(--font-serif)}
-.grad-word{font-style:italic;background:linear-gradient(90deg,#38bdf8,#a78bfa,#e879f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.font-display{font-family:var(--font-sans);letter-spacing:-0.03em}
+.grad-word{font-style:italic;background:linear-gradient(90deg,#0284c7,#6366f1,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes rise{from{opacity:0;transform:translateY(18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 .rise{animation:rise .85s cubic-bezier(.22,1,.36,1) both}
 @media (prefers-reduced-motion: reduce){.rise{animation:none}}

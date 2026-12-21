@@ -1,6 +1,7 @@
 import BatLanding from "@/components/BatLanding";
 import CommandPalette from "@/components/CommandPalette";
 import Footer from "@/components/Footer";
+import GitHubStreak from "@/components/GitHubStreak";
 import Hero from "@/components/Hero";
 import ModelCard from "@/components/ModelCard";
 import Skills from "@/components/Skills";
@@ -61,6 +62,14 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
             <SectionHeader index="00 // ABOUT" title="What I Am Looking For" subtitle="HYDERABAD OR REMOTE" />
             <p className="max-w-3xl text-base leading-relaxed text-secondary">{ABOUT}</p>
+          </div>
+        </section>
+
+        {/* ── GitHub Streak ─────────────────────────────────── */}
+        <section id="github" className="border-b border-gunmetal">
+          <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+            <SectionHeader index="01B // GITHUB ACTIVITY" title="GitHub Streak" subtitle="PUBLIC CONTRIBUTIONS · UPDATED HOURLY" />
+            <GitHubStreak />
           </div>
         </section>
 

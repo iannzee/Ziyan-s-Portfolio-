@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f4f6fb",
+  themeColor: "#f6f1e7",
 };
 
 export default function RootLayout({
@@ -63,7 +63,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${jetbrains.variable} ${newsreader.variable}`}>
-      <body>{children}</body>
+      <body><script dangerouslySetInnerHTML={{ __html: "try{if(sessionStorage.getItem('zen-intro-seen')==='1')document.documentElement.dataset.introSeen='1'}catch(e){}" }} />{children}</body>
     </html>
   );
 }

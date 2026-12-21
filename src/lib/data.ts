@@ -52,14 +52,14 @@ export const PROJECTS: Project[] = [
     problem:
       "A free visual-learning app that teaches ML/AI from zero to interview-ready, built for my own preparation and for friends who are starting from zero like me.",
     architecture: [
-      "132 lessons in 11 phases in a fixed sequence: Python, Maths for ML, SQL, Data Science, DSA, ML, Deep Learning, NLP, GenAI, LLM Evaluation, Interview — each lesson has a quiz, an exercise, and resources.",
+      "144 lessons in 12 phases in a fixed sequence: Foundations, Python, Maths for ML, SQL, Data Science, DSA, ML, Deep Learning, NLP, GenAI, LLM Evaluation, Interview — each lesson has a quiz, an exercise, and resources.",
       "Accounts with saved progress (Google/GitHub/email/guest), XP, streaks, daily quests, friends leaderboard, certificates, revision flashcards, an in-browser Python/SQL code runner, and an Ask Nexus AI tutor.",
     ],
     pipeline: ["PYTHON", "MATHS", "SQL", "DATA SCI", "DSA", "ML", "DL", "NLP", "GENAI", "EVAL", "INTERVIEW"],
     stack: ["JavaScript", "Supabase", "Vercel", "Gemini API", "PWA"],
     proof: [
       "Live and free to try — no card, guest entry works",
-      "132 lessons · 11 phases · 90 curated resources (count them in the app)",
+      "144 lessons · 12 phases · 98 curated resources (count them in the app)",
       "Pre-launch audit done: private material blocked publicly, AI chat rate-limited, password reset, deep-links",
     ],
     learned:
@@ -67,7 +67,7 @@ export const PROJECTS: Project[] = [
     hardest:
       "The AI tutor silently failed because the Gemini model it called had been shut down. Fixing it meant reading the real error, switching models with a fallback, and verifying live — not trusting that a pasted key means it works.",
     image: "/projects/knightlearn.svg",
-    imageAlt: "KnightLearn AI learning path with 11 phases from Python to Interview",
+    imageAlt: "KnightLearn AI learning path with 12 phases from Foundations to Interview",
     live: "https://ml-ai-visualized.vercel.app/",
     liveLabel: "Live demo — ml-ai-visualized.vercel.app",
   },

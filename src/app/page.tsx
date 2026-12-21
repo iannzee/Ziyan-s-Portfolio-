@@ -1,6 +1,8 @@
 import Footer from "@/components/Footer";
 import GitHubStreak from "@/components/GitHubStreak";
 import Hero from "@/components/Hero";
+import IntroGate from "@/components/IntroGate";
+import ZenGuide from "@/components/ZenGuide";
 import ModelCard from "@/components/ModelCard";
 import Skills from "@/components/Skills";
 import Timeline from "@/components/Timeline";
@@ -16,10 +18,10 @@ function SectionHeader({
   subtitle: string;
 }) {
   return (
-    <div className="mb-8 flex items-end justify-between gap-4 border-b border-gunmetal pb-3">
+    <div className="mb-8 flex items-end justify-between gap-4 border-b border-gunmetal pb-4">
       <div>
-        <p className="font-mono text-[11px] tracking-[0.2em] text-muted">{index}</p>
-        <h2 className="font-display mt-1 text-3xl font-light tracking-tight text-primary sm:text-4xl">
+        <p className="flex items-center gap-2.5 font-mono text-[11px] tracking-[0.3em] text-accent"><span className="seal h-5 w-5 text-[10px]" aria-hidden="true">心</span>{index}</p>
+        <h2 className="font-display mt-2 text-4xl font-light tracking-[0.03em] text-primary sm:text-5xl">
           {title}
         </h2>
       </div>
@@ -33,6 +35,8 @@ function SectionHeader({
 export default function Home() {
   return (
     <>
+      <IntroGate />
+      <ZenGuide />
       <main>
         <Hero />
 

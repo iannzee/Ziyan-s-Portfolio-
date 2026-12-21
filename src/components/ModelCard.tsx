@@ -5,9 +5,9 @@ import type { Project } from "@/lib/data";
 import PipelineDiagram from "./PipelineDiagram";
 
 const STATUS_DOT: Record<Project["status"], string> = {
-  ONGOING: "bg-amber-300 animate-status-pulse",
-  LIVE: "bg-emerald-300",
-  COMPLETE: "bg-sky-300",
+  ONGOING: "bg-[#c98a2d] animate-status-pulse",
+  LIVE: "bg-accent",
+  COMPLETE: "bg-[#5b7a5e]",
 };
 
 export default function ModelCard({
@@ -22,7 +22,7 @@ export default function ModelCard({
 
   return (
     <article
-      className="shine panel-edge rounded-md border border-gunmetal bg-surface transition-colors hover:border-gunmetal-bright"
+      className="panel-edge rounded-2xl border border-gunmetal bg-surface transition-colors hover:border-gunmetal-bright"
       style={{ "--shine-delay": `${index * 1.1}s` } as React.CSSProperties}
     >
       {/* Project visual */}
@@ -33,7 +33,7 @@ export default function ModelCard({
         width={1200}
         height={630}
         loading="lazy"
-        className="aspect-[1200/630] w-full border-b border-gunmetal object-cover"
+        className="aspect-[1200/630] w-full rounded-t-2xl border-b border-gunmetal object-cover"
       />
 
       {/* Header */}
@@ -112,7 +112,7 @@ export default function ModelCard({
             <ul className="mt-2 space-y-1.5">
               {project.proof.map((line) => (
                 <li key={line} className="flex gap-2 text-[13px] leading-relaxed text-secondary">
-                  <span aria-hidden="true" className="text-emerald-300">✓</span>
+                  <span aria-hidden="true" className="text-accent">✓</span>
                   <span>{line}</span>
                 </li>
               ))}
@@ -131,12 +131,12 @@ export default function ModelCard({
         {/* Proof links */}
         <div className="flex flex-wrap gap-3">
           {project.live ? (
-            <a href={project.live} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md border border-emerald-300/50 bg-emerald-300/10 px-3 py-2 font-mono text-[11px] text-primary transition-colors hover:border-emerald-200">
+            <a href={project.live} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-accent/50 bg-accent-dim px-4 py-2 font-mono text-[11px] text-primary transition-colors hover:border-accent">
               ▶ {project.liveLabel}
             </a>
           ) : null}
           {project.github ? (
-            <a href={project.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md border border-gunmetal bg-raise px-3 py-2 font-mono text-[11px] text-secondary transition-colors hover:border-gunmetal-bright hover:text-primary">
+            <a href={project.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-gunmetal bg-raise px-4 py-2 font-mono text-[11px] text-secondary transition-colors hover:border-gunmetal-bright hover:text-primary">
               {project.githubLabel} ↗
             </a>
           ) : null}

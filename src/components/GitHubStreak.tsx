@@ -38,7 +38,7 @@ async function getStreak(): Promise<{ total: number; current: number; longest: n
   }
 }
 
-const COLORS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"];
+const COLORS = ["#e7dfcf", "#c9d6c0", "#8fae8b", "#4f7d5a", "#24543a"];
 
 export default async function GitHubStreak() {
   const g = await getStreak();
@@ -53,7 +53,7 @@ export default async function GitHubStreak() {
     <div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {stats.map(([v, label]) => (
-          <div key={label} className="rounded-xl border border-[#39d353]/30 bg-[#39d353]/5 p-4 text-center">
+          <div key={label} className="rounded-2xl border border-gunmetal bg-surface p-4 shadow-sm text-center">
             <p className="text-2xl font-semibold text-primary">{v}</p>
             <p className="mt-1 font-mono text-[10px] tracking-wider text-muted">{label.toUpperCase()}</p>
           </div>

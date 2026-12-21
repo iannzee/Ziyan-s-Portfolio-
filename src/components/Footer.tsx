@@ -14,11 +14,7 @@ export default function Footer() {
   return (
     <footer id="contact" className="border-t border-gunmetal bg-surface/50">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <pre
-          aria-hidden="true"
-          className="mb-8 hidden overflow-x-auto font-mono text-[11px] leading-relaxed text-muted sm:block"
-        >{`$ whoami
-> ziyan.patel — applied ai / ml engineering`}</pre>
+        <p className="font-display mb-8 text-2xl font-light text-primary">静けさの中に、美しさがある <span className="text-base text-muted">— beauty in stillness, proof in the work.</span></p>
 
         <ul className="flex flex-wrap items-center gap-x-6 gap-y-3">
           {LINKS.map((link) => (
@@ -38,8 +34,8 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-gunmetal pt-6 font-mono text-[11px] text-muted sm:flex-row sm:justify-between">
           <span>
-            <span className="text-secondary">SESSION:</span> OPEN_TO_ML_AI_INTERNSHIPS{" "}
-            <span className="mx-1 text-gunmetal-bright">//</span> LOC: HYDERABAD, INDIA
+            <span className="text-secondary">STATUS:</span> OPEN TO ML/AI INTERNSHIPS{" "}
+            <span className="mx-1 text-accent">·</span> HYDERABAD, INDIA
           </span>
           <span>© {new Date().getFullYear()} ZIYAN PATEL</span>
         </div>

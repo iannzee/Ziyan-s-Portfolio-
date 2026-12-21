@@ -54,9 +54,9 @@ body {
 .seal { display: inline-flex; align-items: center; justify-content: center; background: var(--color-accent); color: #fff7ea; border-radius: 4px; font-family: var(--font-serif); transform: rotate(3deg); box-shadow: 0 2px 8px rgba(183,55,42,.35); }
 
 .zen-character { position: relative; filter: drop-shadow(0 14px 22px rgba(28,26,23,.18)); }
-.zc-float { animation: zc-float 3.6s ease-in-out infinite; transform-origin: 110px 140px; }
-@keyframes zc-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-.zc-wave { animation: zc-wave 1.5s ease-in-out infinite; }
+.zc-float { animation: zc-float 4.4s cubic-bezier(.37,0,.23,1) infinite; transform-origin: 110px 140px; }
+@keyframes zc-float { 0%,100% { transform: translateY(0) rotate(-0.6deg); } 50% { transform: translateY(-9px) rotate(0.8deg); } }
+.zc-wave { animation: zc-wave 1.9s cubic-bezier(.37,0,.23,1) infinite; }
 @keyframes zc-wave { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-17deg); } }
 .zc-eyes { animation: zc-blink 4.6s infinite; transform-origin: 110px 82px; }
 @keyframes zc-blink { 0%,93%,100% { transform: scaleY(1); } 96% { transform: scaleY(0.08); } }
@@ -106,3 +106,24 @@ html[data-intro-seen="1"] .intro-gate { display: none; }
 }
 
 .hero-bubble::after { right: 34px; bottom: -9px; }
+
+/* ---- Polish pass: cuter character, calmer motion, finer spacing ---- */
+.zc-sparkles { animation: zc-twinkle 2.8s ease-in-out infinite; transform-origin: 110px 80px; }
+@keyframes zc-twinkle { 0%,100% { opacity: .45; transform: scale(.96); } 50% { opacity: 1; transform: scale(1.05); } }
+.zen-character { transition: transform .5s cubic-bezier(.22,1,.36,1); }
+.guide-character:hover .zen-character { transform: translateY(-3px) rotate(-2deg) scale(1.03); }
+.guide-bubble { width: min(292px, calc(100vw - 140px)); border-radius: 20px; }
+.speech-bubble { border-radius: 20px; box-shadow: 0 18px 40px rgba(28,26,23,.12), inset 0 1px 0 rgba(255,255,255,.7); }
+.panel-edge { box-shadow: 0 12px 34px rgba(28,26,23,.07); }
+h1, h2 { text-wrap: balance; }
+p { text-wrap: pretty; }
+section { scroll-margin-top: 84px; }
+::selection { background: rgba(183,55,42,.22); }
+a, button { -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) {
+  .zen-guide { right: 8px; bottom: 8px; gap: 2px; }
+  .guide-bubble { width: min(250px, calc(100vw - 122px)); padding: 10px 12px; }
+  .guide-btn { padding: 6px 12px; font-size: 10.5px; }
+  .intro-bubble { margin-inline: 4px; }
+}
+@media (prefers-reduced-motion: reduce) { .zc-sparkles { animation: none !important; } }

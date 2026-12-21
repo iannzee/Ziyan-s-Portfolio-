@@ -95,9 +95,9 @@ export default function Hero() {
             <circle cx="168" cy="160" r="2.4" fill="#b7372a" opacity="0.75" />
           </svg>
           <div className="absolute inset-0 flex items-end justify-center pb-2">
-            <ZenCharacter size={205} />
+            <ZenCharacter size={232} />
           </div>
-          <div className="speech-bubble hero-bubble absolute -left-1 top-2 max-w-[215px] sm:left-2" role="status">
+          <div className="speech-bubble hero-bubble absolute -left-1 top-2 max-w-[230px] sm:left-2" role="status">
             <p className="font-display text-[15px] leading-snug text-primary">
               Welcome! Let me guide you through my work. ↓
             </p>

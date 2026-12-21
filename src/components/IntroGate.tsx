@@ -57,7 +57,7 @@ export default function IntroGate() {
         </svg>
 
         <div className="intro-character">
-          <ZenCharacter size={168} />
+          <ZenCharacter size={196} />
         </div>
 
         <div className="speech-bubble intro-bubble" role="status">

@@ -22,7 +22,7 @@ export default function ModelCard({
 
   return (
     <article
-      className="panel-edge rounded-2xl border border-gunmetal bg-surface transition-colors hover:border-gunmetal-bright"
+      className="panel-edge rounded-2xl border border-gunmetal bg-surface transition-all duration-500 hover:-translate-y-1.5 hover:border-gunmetal-bright hover:shadow-[0_22px_44px_rgba(28,26,23,0.12)]"
       style={{ "--shine-delay": `${index * 1.1}s` } as React.CSSProperties}
     >
       {/* Project visual */}

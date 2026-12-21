@@ -86,18 +86,25 @@ export default function ZenCharacter({
 
           {/* face */}
           <g className="zc-eyes">
-            <ellipse cx="92" cy="82" rx="5.5" ry="7" fill="#241a12" />
-            <ellipse cx="128" cy="82" rx="5.5" ry="7" fill="#241a12" />
-            <circle cx="94" cy="79" r="1.8" fill="#fff" />
-            <circle cx="130" cy="79" r="1.8" fill="#fff" />
+            <ellipse cx="92" cy="82" rx="6.6" ry="8.4" fill="#241a12" />
+            <ellipse cx="128" cy="82" rx="6.6" ry="8.4" fill="#241a12" />
+            <circle cx="94.5" cy="78.5" r="2.3" fill="#fff" />
+            <circle cx="130.5" cy="78.5" r="2.3" fill="#fff" />
           </g>
           <path d="M84 70 Q92 65 100 70 M120 70 Q128 65 136 70" stroke="#3a2a1c" strokeWidth="3.4" strokeLinecap="round" fill="none" />
           <path d="M110 84 Q106 96 111 99" stroke="#b97f52" strokeWidth="3" strokeLinecap="round" fill="none" />
-          <path d="M94 108 Q110 120 126 108" stroke="#8a4b32" strokeWidth="4" strokeLinecap="round" fill="none" />
-          <ellipse cx="80" cy="99" rx="9" ry="5.5" fill="#e58e6d" opacity="0.45" />
-          <ellipse cx="140" cy="99" rx="9" ry="5.5" fill="#e58e6d" opacity="0.45" />
+          <path d="M93 107 Q110 123 127 107 Q110 115 93 107Z" fill="#8a4b32" />
+          <path d="M100 114 Q110 119 120 114 Q110 117 100 114Z" fill="#e58e6d" opacity="0.8" />
+          <ellipse cx="80" cy="99" rx="10" ry="6" fill="#e58e6d" opacity="0.62" />
+          <ellipse cx="140" cy="99" rx="10" ry="6" fill="#e58e6d" opacity="0.62" />
           {/* light stubble */}
           <path d="M84 112 Q110 132 136 112 Q132 128 110 130 Q88 128 84 112Z" fill="#2b211a" opacity="0.18" />
+          <path d="M78 40 Q96 26 118 30" stroke="#6b5a4a" strokeWidth="4" strokeLinecap="round" fill="none" opacity="0.55" />
+          <g className="zc-sparkles" fill="#b7372a">
+            <path d="M34 58 l2.4 6 6 2.4 -6 2.4 -2.4 6 -2.4 -6 -6 -2.4 6 -2.4Z" opacity="0.75" />
+            <path d="M196 118 l1.8 4.6 4.6 1.8 -4.6 1.8 -1.8 4.6 -1.8 -4.6 -4.6 -1.8 4.6 -1.8Z" opacity="0.6" />
+            <circle cx="28" cy="112" r="3" opacity="0.5" /><circle cx="202" cy="36" r="2.6" opacity="0.55" />
+          </g>
         </g>
       </svg>
     </div>

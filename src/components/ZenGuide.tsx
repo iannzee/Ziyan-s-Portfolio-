@@ -103,7 +103,7 @@ export default function ZenGuide() {
         aria-label="Guide character — go to next section"
         className="guide-character"
       >
-        <ZenCharacter size={84} waving={active === 0} label="" />
+        <ZenCharacter size={104} waving={active === 0} label="" />
       </button>
     </aside>
   );

@@ -1,1 +1,244 @@
-JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNyAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZ2l0aHViLmNvbS9pYW5uemVlKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDMzMy42ODA5IDc1OC44Njg3IDQwNC43ODMxIDc2OC43MDg3IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3ppeWFucG9ydGZvbGlvLnZlcmNlbC5hcHAvKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDQxMS40NzQzIDc1OC44Njg3IDQ5OS44ODY3IDc2OC43MDg3IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago2IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL21sLWFpLXZpc3VhbGl6ZWQudmVyY2VsLmFwcC8pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMjY4LjIzNyA2MTEuMjA4NyAzMTIuNzUxIDYyMi4wMDg3IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago3IDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLU9ibGlxdWUgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YzIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKOCAwIG9iago8PAovQW5ub3RzIFsgNCAwIFIgNSAwIFIgNiAwIFIgXSAvQ29udGVudHMgMTIgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgMTEgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIAogIC9UcmFucyA8PAoKPj4gL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyAxMSAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjEwIDAgb2JqCjw8Ci9BdXRob3IgKFppeWFuIFBhdGVsKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjIxMTY0MDA1KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjIxMTY0MDA1KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKFwodW5zcGVjaWZpZWRcKSkgL1RpdGxlIChaaXlhbiBQYXRlbCBcMjA0IEFJL01MIEVuZ2luZWVyIEludGVybiBSZXN1bWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTEgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA4IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKMTIgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjk4NQo+PgpzdHJlYW0KR2IhI10/JEchYCg0R1lUMyk8aCUjKW1DLUxBIzBhRURmdCxcPHRTNmNIOyZTIk0hdScvTllDZXJVRykpIyY1JiFtVlFROlJmdFpPUUY+KWxnMU8lcVV1VGN0bXA4UCwyUF1EZzYmJXQ7Ilc8VjxkOzI0cm0pQS0oYGhvVF9laU1XcUROV2FsQnN1bStuSmxGXkgzYUlkZGUnLEIoZ1lSS1tZWk0sUVM2XmBZbzxsZkxEW2xSVUYxZ04lNjhzZG06ZFU1TCY4MjplYyVaLlpUazxZSiopXHJkSGhPa3JddVBCLTolMi5yWFBYLW9lSiM3QlxAIWVbJEtTOkcicERyUUVAV0MtVycmQmliIWJBWDZGSkpNbEsiOy09JWM1ajMtRTZFTWJRNGNeYTcwS1dzODAiTiM+a0tRJUhWVGxoWG1YK3BuXURQdVxpNjVsaSlGPl0+TGouV0AoZ1wlKTdtJD5vXjFsVVFcVU1vZVQ/YUQuaCklUi09cXEhVDZJXDp0K0xjYlknKTlBT2BvSVI9W1tJQW09Yk9McnNEPFldNnIpUSM8b047bFZqaCxqISJKUkMlKChmTF8+SnUoN0NcS3NhR2JEO2VmYGNSYSxjPzYwQyY3U3JnW3AiU211SHNISE1KYV8/JWdfWT4/WGdAXCsoVWFwTHNUL0RSb2Upb0ozZklRPSlrJCQmMG5jZi1cdTQkY2RDRmZBbGpkZ15kSWZyVFRzLzNNMlphVF4iYlZuZ3BuQ1RURGpROS4yRmpMXXJicUIuOUJjTl5lWFw5XysuP2pFYSJONEFKWVlvSFZYWzU/YTVrbmk7YWRATXJJME9AQSpbTFdFIS5LVixDMlZEYnJTb1svMGMlSWwoWHBHK3ExR0JwRD47YEYqNT0hVGM/UE1Jb2JRcDlLaT00X1FDQzNNXXFIXVRiWy5HKjZiOyI+aT1NOFtQNEUoTi1HO2stYi5fYDZacD8sViNBWURHXGhSZShrSWAhSldIJFtOb2piPmdJO2UwPS9nbFBNTVs8XDM4WFE/KzFgUT0sbCtKVTIlL2Q5NWxCRjBVRnEubGNIcWkrIVtNaVc4dFRkSEYzUEMiZz4nZHMqXUhBJFJDSWRMYihtaTA7MyM1XFphJGtkY19WRiRYLUpLXl8sPzhIJD1obyMzYT0xKTEqWD9Ta2xYOGBuJ1VwK3VxNj8ySFgtMy0sOkJhMjxIUmlWVlNJakFsN2cpJ285MFVVOF9ZZD5HWyI/bFFcSlApOS9qYUtPLlAtJ20tR1AiM1Q9LThSJDU9QSRAUyJdciNjNiNldG8rZXIpL1hvaXJMVmkxUSRGbUpbPFlTIi40bmdzSjA0VVk0WmpQVkxoQDk7TDM9ZEw4X09LYicsYm0uJ25dS0QqXk9rIjEuTFYyU1RGPXRBST8iV0NaZkxtYEZFMGZUN2hoTzsqQkZOMz9jbztnOVAkQzZEIi4hQ05lYGVRVG86VWNAXjxLO2Y0SVdzZVA9WD42STFTPHJaOm5DPDhxT2FAOzQ/WlNHJGtmREZnZElTZ2NuOE5ISDVIQWxfVCZeM0YtIyZyPFwnPUZrZGtuJDUlS2dQZDwoNUVTSl9PWD9qWzY8MkVeS2t1KXRpXCR1ME1TXi0lVF9MRl9KXmEkMmFTNCVPa09ZYEBiazYsQEVMVDttdTJOQlFHZ28jL1wuMikqTSVHZERLXXAjPVtGTThFY1MoXjxIUTtaLCdMX100ODgyPlopWGZGLHBdZls3WTF0aXNMOiFJS1k0V1UqJSUoZyQmYThBX2tcZ2ojZ0VSYC1RMzA4JWdFcXVMajFBT2BHQms2VWtYYFksbWZkKm4oKGEhPFA5K0w7ZlhEXE8lPGVGbCI7SjNbS0I7WDg6KUNZRiNlaj1NTjh0bWo7UjhSVWFURUxfJUJUWz0xcFYrXzZLSEk5OVlBKD5TYmo/TjFfbTdXYUxjPyRRRWFfX2IkOEU2a0FRVWRSS1RKI2ZNZDJwLF5xP0InaD5AKk4iQXFWTjs8UFZGR3JcOVRJa1JQLik6cWI9aVoqNWk0Qi5rOGtQaik6KjZYYiI1cTc6KzAwYDQjNjglW2Y+W3FDKGxZWGpEUXEzOjk9V3ExWWZgSEsubm8rXV9JYWtsJWlzLFRHKEYlOlxMNilZWlUsN3EqOWVnNl4jaWI5YUQiMC8sTEJxN1E2XSpERFxUWjBFYmw4LGRXcWlPS2hEZ3VRREFpKzFpO05JViZTN0Mtbmo6VS1pTjY1KTREQ1ZARkZAOzQoKW86JztFamgyTUJgSD4tUDM2cGAkYnRzLV4hc2lpNSFWTGY4RUpCNC9NRkwlRDdjOE4iUz50YmArUmhlZCFUV0pLcCozbGM7ZDsvPVtvSF5MXC0rLjhPJ1cuOCo3dGhdb3JWb2UnZVM6NiFzJDw3MVlwT1RpaTNoXVRnRicoQVQ+KDsyTytROktkPWZZQnJqWGV0Qy1nRUVUJSo6cDdwQmk/WnJxUFVmZF1pI0clKW5QKzknakc9UGNzUkVmTyRZQlEjMy4zM1FlRUJJUW1qQDJsISs3XFltOWAhRkVMZi9HOXVzTUA9Yz1BKU9UJjwuXVomKXMwNGJIZXMhLkUsSDVdTWAoaFlSLjxHNUQwPig5LGlLZl9MOHUnQk1uSztQRVFzQF1PSCUmZS1qcjRZOmwqISU+Ik9lL0w8STVQOHI0cWwiK2RPPmU/O1EzMChRMU9eWVsjYmkwRm9vXCsuI21zVHIvMmRPVyhgNGk9Yi9oSmYkXWQjIVMoLiguYSJNJj0jOl49NV5gJltncVRoa0gwTl86aGMwOSNVUSgqJTk2PWdiR0RgYGdaIThtPE10ZkA9Zj9lci5lZlczQ1FSTUowPFA8SGZGSSE6LENbIS9edSEqIitccUo/Sko9bHE/N3NoMCQ4PHRnS2pmQGlBZG5yUkA9TGssLCJRMEElKG9SWTgkT1RgUDRyLCVyMj5HclNSR0ZzTF02RTlqYSIrbCEuIStGPSsoO2RGNixIX19sTmRUV1BWY2RJUC5yaGpXWTNxLXAqTG9FJVZNMGdhOzMhXzdPS0ZuWlcnOV9nWDVNXUIoTSNIaCkkX15IL1ZlSFEkN2xCNSxxODo9OTBjXXJMN1gzbVVAcEtJW3EpKCdITj1OU3UrWShzQCJNZ1IoUTY2ZlFCJSFqUFY7JjhoUGldWm9NLFYqRHIuR1JmSGFqV1RbP1UibU87cU9WVjdIQFZpJChZdXJcYj5CXC0pQDBIPlViJUstaEg3UVQjbk1xI0o1aGBQUDApYC0rWkVkNFcwQV9ZLHE/LjFlXls7cXFCYlNiRyE6QG9HSFBGZ19TNGNjUyhgImxNdWk7LTw8WmUoKmpGaCNwQ0NtY01YQUI2YiJOal05b0ZZKSRJQz4ubGktJWpoWDdvOmI1ITdWRXU3dV4wWVBNZm0pMDdOXSllZkxEQ1lIT05UVzxIJCk+W0FEcS8rZiFIMlJEZ282J19AXSRGPiVJJSIqbkBJcnQuV01iKiowMExVb1Y4NGlgPlFhciw2WzJpYDBoKytuXEJfOGNETFIhR1c7a2EvbUoxNy9FPjpXKW9tPUJcTFI2aGleZ09cLVdlTXI4XEghWVwoJkNRYSttWV9ySHAlKU91cjZOJV80XSFUNjtTaV0yUVlLJllwclZLTnNHZSlzKGkmYCFPO2MuNVQmUVpxWk8qQEBAdG5aVEJIc0gnMFIucHRkJTtJUTQwKC9bNCFHYFwta3Q8XiFyXSxgVyZYciM+MHJuTi5SOiVtMEsoXWlDV0MsX2YvYydbQFJTNWFzUy02ZF46SjgjOW1qRilVWkwyTjIyQVEzYSJaVS9JbEUvXjxPSGNnW0lyJXRqanRHV2kyYEVpOGwrZDx0a0Vgb0Y7JitKNDRqOl9yXjtfcW5oaWFlKT1jNl8pbD5pXWVvYmtuS10zaGJJTSQrJkQpPjNLSlZQcSZwYU1pXCsyRmJeXX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTMKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMTIgMDAwMDAgbiAKMDAwMDAwMDIxOSAwMDAwMCBuIAowMDAwMDAwMzMxIDAwMDAwIG4gCjAwMDAwMDA1MDkgMDAwMDAgbiAKMDAwMDAwMDY5NSAwMDAwMCBuIAowMDAwMDAwODgxIDAwMDAwIG4gCjAwMDAwMDA5OTYgMDAwMDAgbiAKMDAwMDAwMTIzMSAwMDAwMCBuIAowMDAwMDAxMzAwIDAwMDAwIG4gCjAwMDAwMDE2MTEgMDAwMDAgbiAKMDAwMDAwMTY3MSAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw4NWIzMTE5MjRjMDVkZTQ1MTVhZTJkN2UxZjg2YjJjZD48ODViMzExOTI0YzA1ZGU0NTE1YWUyZDdlMWY4NmIyY2Q+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDEwIDAgUgovUm9vdCA5IDAgUgovU2l6ZSAxMwo+PgpzdGFydHhyZWYKNDc0OAolJUVPRgo=
+%PDF-1.3
+%     ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/iannzee)
+>> /Border [ 0 0 0 ] /Rect [ 330 763.8898 410 777.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ziyanportfolio.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 415 763.8898 520 777.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/Annots [ 5 0 R 6 0 R ] /Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+>>
+endobj
+9 0 obj
+<<
+/Author (Ziyan Patel) /CreationDate (D:20261221164059+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261221164059+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Ziyan Patel - AI/ML Engineer Intern Resume) /Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/Count 1 /Kids [ 7 0 R ] /Type /Pages
+>>
+endobj
+11 0 obj
+<<
+/Length 6923
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 19 Tf 22.8 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 235.3558 799.8898 Tm (ZIYAN PATEL) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+.11 .3 .85 rg
+BT 1 0 0 1 233.7428 778.8898 Tm (AI / ML ENGINEER INTERN) Tj T* ET
+BT /F1 8.2 Tf 9.84 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 95.3889 766.8898 Tm (Hyderabad, India | ziyanpatel10t@gmail.com | +91 7841942343 | github.com/iannzee | ziyanportfolio.vercel.app) Tj T* ET
+.11 .3 .85 RG
+n 40 762.8898 m 555.2756 762.8898 l S
+BT /F2 9.5 Tf 11.4 TL ET
+.11 .3 .85 rg
+BT 1 0 0 1 40 750.8898 Tm (PROFESSIONAL SUMMARY) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 738.8898 Tm (Final-year B.E. Computer Science Engineering student at Osmania University \(CGPA 8.5; expected July 2027\) seeking) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 727.8898 Tm (a paid AI/ML Engineer internship in Hyderabad or remote. Founder and developer of KnightLearn AI, a live ML/AI) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 716.8898 Tm (learning platform. Builds applied AI with LLMs, RAG, NLP and agent-style tool routing, plus classical ML for) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 705.8898 Tm (forecasting and classification.) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+.11 .3 .85 rg
+BT 1 0 0 1 40 690.8898 Tm (TECHNICAL SKILLS) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 678.8898 Tm (Applied AI: Generative AI, LLMs, RAG, Prompt Engineering, Llama 3, Ollama, FAISS, Vector Retrieval, LLM) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 667.8898 Tm (Evaluation) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 656.8898 Tm (ML & NLP: XGBoost, Time-Series Forecasting, Classification, Feature Engineering, TF-IDF, Cosine Similarity, Model) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 645.8898 Tm (Evaluation, NLTK, spaCy) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 634.8898 Tm (Programming & Product: Python, SQL, JavaScript, FastAPI, REST APIs, Streamlit, Supabase, Vercel, Git, GitHub,) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 623.8898 Tm (DSA, OOP) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+.11 .3 .85 rg
+BT 1 0 0 1 40 608.8898 Tm (SELECTED PROJECTS) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 594.8898 Tm (KnightLearn AI - Founder & Developer \(Flagship\) | ml-ai-visualized.vercel.app) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.22 .25 .3 rg
+BT 1 0 0 1 40 583.8898 Tm (JavaScript, Supabase, Vercel, Gemini API, PWA) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 573.8898 Tm (- Built and shipped a free visual ML/AI learning platform: 144 lessons in 12 phases \(Foundations to Interview\)) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 562.8898 Tm (with 98 curated resources, quizzes, exercises, XP/streaks, leaderboard, certificates, flashcards, in-browser) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 551.8898 Tm (Python/SQL code runner and an Ask Nexus AI tutor.) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 540.8898 Tm (- Added a guided Nexus-character tutorial, founder credit on landing/login linking to portfolio, and a server-) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 529.8898 Tm (verified owner-only Personal Space with interview preparation, private GitHub Streak and Active Users view;) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 518.8898 Tm (completed a pre-launch security/privacy audit.) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 505.8898 Tm (BIS Sahayta - AI Assistant for Indian Standards) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.22 .25 .3 rg
+BT 1 0 0 1 40 494.8898 Tm (Python, FastAPI, Llama 3, Ollama, FAISS, RAG) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 484.8898 Tm (- Built a RAG assistant for Indian Standards/BIS queries returning LLM answers with source citations; local Llama) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 473.8898 Tm (3 inference with FAISS retrieval for offline use, multilingual responses, guided query flow and conversation) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 462.8898 Tm (memory.) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 449.8898 Tm (Sales & Demand Forecasting for Businesses) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.22 .25 .3 rg
+BT 1 0 0 1 40 438.8898 Tm (Python, XGBoost, Time-Series Analysis, Feature Engineering) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 428.8898 Tm (- Built an XGBoost forecasting workflow with calendar, lag and moving-average features and a chronological) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 417.8898 Tm (train/test split; evaluated with MAE, RMSE and MAPE.) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 404.8898 Tm (Resume & Candidate Screening System) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.22 .25 .3 rg
+BT 1 0 0 1 40 393.8898 Tm (Python, NLP, NLTK, spaCy, TF-IDF, Cosine Similarity) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 383.8898 Tm (- Created an NLP pipeline to preprocess resumes, extract skills and compare candidates with job requirements;) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 372.8898 Tm (combined TF-IDF similarity and skill overlap for role-fit scores, skill-gap insights and rankings.) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 359.8898 Tm (NEXUS - AI Personal Assistant \(Ongoing\)) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.22 .25 .3 rg
+BT 1 0 0 1 40 348.8898 Tm (Python, Generative AI, NLP, LLMs, Tool Routing) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 338.8898 Tm (- Developed intent detection, agent-style tool routing, short-term memory and modular search/file/task tools for) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 327.8898 Tm (multi-turn conversations.) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+.11 .3 .85 rg
+BT 1 0 0 1 40 312.8898 Tm (EXPERIENCE & TRAINING) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 300.8898 Tm (Future Interns - Machine Learning Intern    Aug 2026 - Sep 2026) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 289.8898 Tm (Applied ML projects: resume/candidate screening, sales-demand forecasting, and support-ticket classification and) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 278.8898 Tm (prioritization.) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 267.8898 Tm (Teks Academy - AI-Powered Data Science    Jun 2026 - Dec 2026 \(In progress\)) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+.11 .3 .85 rg
+BT 1 0 0 1 40 252.8898 Tm (EDUCATION) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.07 .09 .15 rg
+BT 1 0 0 1 40 240.8898 Tm (Osmania University - Bachelor of Engineering, Computer Science Engineering | CGPA: 8.5 | Expected July 2027) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000446 00000 n 
+0000000614 00000 n 
+0000000790 00000 n 
+0000001019 00000 n 
+0000001088 00000 n 
+0000001385 00000 n 
+0000001445 00000 n 
+trailer
+<<
+/ID 
+[<dc0d82150037f4affbbef8b7f16320f9><dc0d82150037f4affbbef8b7f16320f9>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 9 0 R
+/Root 8 0 R
+/Size 12
+>>
+startxref
+8420
+%%EOF

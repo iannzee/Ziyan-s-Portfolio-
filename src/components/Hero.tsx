@@ -75,6 +75,27 @@ export default function Hero() {
             </button>
           </div>
 
+          {/* Proof Cards (Master pick B): live products, honest numbers */}
+          <div className="mt-12">
+            <p className="font-mono text-[11px] tracking-[0.35em] text-muted">PROOF, NOT CLAIMS</p>
+            <h2 className="font-display mt-2 text-3xl font-light text-primary sm:text-4xl">Live products. Honest numbers.</h2>
+            <div className="mt-5 grid gap-4 sm:grid-cols-3">
+              <a href="https://ml-ai-visualized.vercel.app/" target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-gunmetal bg-surface/90 p-5 shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent">
+                <span className="font-display text-xl text-primary">KnightLearn AI</span>
+                <span className="mt-2 block text-sm leading-relaxed text-secondary">216 lessons · 14 phases · 134 resources</span>
+              </a>
+              <a href="https://github.com/iannzee/BIS-Sahayta" target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-gunmetal bg-surface/90 p-5 shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent">
+                <span className="font-display text-xl text-primary">BIS Sahayta</span>
+                <span className="mt-2 block text-sm leading-relaxed text-secondary">RAG with source citations</span>
+              </a>
+              <a href="#projects" className="rounded-2xl border border-gunmetal bg-surface/90 p-5 shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent">
+                <span className="font-display text-xl text-primary">Zex</span>
+                <span className="mt-2 block text-sm leading-relaxed text-secondary">Local Jarvis-like assistant</span>
+              </a>
+            </div>
+            <a href="#projects" className={`${btn} mt-5 bg-primary font-medium text-[#f6f1e7] shadow-md transition duration-200 ease-out hover:bg-accent active:scale-[0.97]`}>See projects</a>
+          </div>
+
           <dl className="mt-12 grid grid-cols-1 overflow-hidden rounded-2xl border border-gunmetal bg-surface/85 shadow-sm sm:grid-cols-3">
             {TELEMETRY_STRIP.map((cell, i) => (
               <div key={cell.value} className={`px-5 py-4 ${i < TELEMETRY_STRIP.length - 1 ? "border-b border-gunmetal sm:border-b-0 sm:border-r" : ""}`}>

@@ -52,15 +52,15 @@ export const PROJECTS: Project[] = [
     problem:
       "Founder and developer of a free visual-learning app that teaches ML/AI from zero to interview-ready, built for my own preparation and for friends starting from zero like me. Founder credit is shown on the landing and login pages and links back to this portfolio.",
     architecture: [
-      "144 lessons in 12 phases in a fixed sequence: Foundations, Python, Maths for ML, SQL, Data Science, DSA, ML, Deep Learning, NLP, GenAI, LLM Evaluation, Interview — each lesson has a quiz, an exercise, and resources.",
+      "216 lessons in 14 phases in a fixed sequence: Foundations, Python, Maths for ML, SQL, Data Science, DSA, ML, Deep Learning, NLP, GenAI, LLM Evaluation, Production Software Engineering, Forward Deployed Engineering, Interview — each lesson has a quiz, an exercise, and resources.",
       "Accounts with saved progress (Google/GitHub/email/guest), XP, streaks, daily quests, friends leaderboard, certificates, revision flashcards, an in-browser Python/SQL code runner, an Ask Nexus AI tutor, and a guided Nexus-character tutorial for new users.",
       "Owner-only Personal Space (server-verified) with interview-preparation material, a private GitHub Streak tab, and an Active Users view; private content is never in the public bundle.",
     ],
-    pipeline: ["PYTHON", "MATHS", "SQL", "DATA SCI", "DSA", "ML", "DL", "NLP", "GENAI", "EVAL", "INTERVIEW"],
+    pipeline: ["PYTHON", "MATHS", "SQL", "DATA SCI", "DSA", "ML", "DL", "NLP", "GENAI", "EVAL", "PRODUCTION", "FDE", "INTERVIEW"],
     stack: ["JavaScript", "Supabase", "Vercel", "Gemini API", "PWA"],
     proof: [
       "Live and free to try — no card, guest entry works",
-      "144 lessons · 12 phases · 98 curated resources (count them in the app)",
+      "216 lessons · 14 phases · 134 curated resources (count them in the app)",
       "Guided tutorial, founder credit on landing/login, and owner-only Personal Space with Active Users",
       "Pre-launch audit done: private material blocked publicly, AI chat rate-limited, password reset, deep-links",
     ],
@@ -69,7 +69,7 @@ export const PROJECTS: Project[] = [
     hardest:
       "The AI tutor silently failed because the Gemini model it called had been shut down. Fixing it meant reading the real error, switching models with a fallback, and verifying live — not trusting that a pasted key means it works.",
     image: "/projects/knightlearn.svg",
-    imageAlt: "KnightLearn AI learning path with 12 phases from Foundations to Interview",
+    imageAlt: "KnightLearn AI learning path with 14 phases from Foundations to Interview",
     live: "https://ml-ai-visualized.vercel.app/",
     liveLabel: "Live demo — ml-ai-visualized.vercel.app",
   },
@@ -264,12 +264,12 @@ export const EDUCATION = {
 
 export const TELEMETRY_STRIP = [
   { value: "KnightLearn AI — live, free", label: "Flagship product" },
-  { value: "144 lessons · 12 phases · 98 resources", label: "Built & audited" },
+  { value: "216 lessons · 14 phases · 134 resources", label: "Built & audited" },
   { value: "B.E. CSE '27 · CGPA 8.5", label: "Osmania University" },
 ] as const;
 
 export const SUMMARY =
-  "Final-year CSE student at Osmania University, Hyderabad (CGPA 8.5, graduating July 2027). I build applied AI in Python — a live ML/AI learning platform (144 lessons, 12 phases, 98 resources), RAG assistants with citations, tool-routing agents, and classical ML in forecasting and NLP. Open to ML/AI internships in Hyderabad or remote.";
+  "Final-year CSE student at Osmania University, Hyderabad (CGPA 8.5, graduating July 2027). I build applied AI in Python — a live ML/AI learning platform (216 lessons, 14 phases, 134 resources), RAG assistants with citations, tool-routing agents, and classical ML in forecasting and NLP. Open to ML/AI internships in Hyderabad or remote.";
 
 export const ABOUT =
-  "I am looking for an ML/AI Engineer internship where I can ship real systems and learn from a strong team. My strongest proof is live: KnightLearn AI, a free learning platform I founded, built, audited, and keep improving — 144 lessons, 12 phases, 98 resources, with a guided tutorial and an owner-only Personal Space. My other projects are public on GitHub, and I would rather show honest method and limits than impressive numbers I cannot defend.";
+  "I am looking for an ML/AI Engineer internship where I can ship real systems and learn from a strong team. My strongest proof is live: KnightLearn AI, a free learning platform I founded, built, audited, and keep improving — 216 lessons, 14 phases, 134 resources, with a guided tutorial and an owner-only Personal Space. My other projects are public on GitHub, and I would rather show honest method and limits than impressive numbers I cannot defend.";
